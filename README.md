@@ -12,3 +12,4 @@ https://docs.veracode.com/r/GitHub_Workflow_Integration_for_Repo_Scanning
 invalid
 fix for Sast
 new test
+new scan for sast
